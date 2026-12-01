@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>FNAF: Multimeter Night Shift — The Backrooms Electronics Workshop</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="game"></div>
+<div id="hud">
+  <div id="brand" class="panel"><strong>FNAF: MULTIMETER NIGHT SHIFT</strong><span>THE BACKROOMS / SHIFT 01</span></div>
+  <div id="objective" class="panel"><div class="heading">NIGHT SHIFT OBJECTIVE</div>Explore the workshop and inspect the equipment behaving strangely.<div id="clueCount">ANOMALIES LOGGED: 0 / 4</div></div>
+  <div id="mapWrap" class="panel"><div id="mapTitle">FACILITY MAP · NORTH ↑</div><canvas id="map" width="380" height="300"></canvas></div>
+  <div id="crosshair"></div>
+  <div id="prompt" class="panel"></div>
+  <div id="toast" class="panel"></div>
+  <div id="note" class="panel"><h2 id="noteTitle">FIELD NOTE</h2><p id="noteText"></p><button id="closeNote">CLOSE [E]</button></div>
+  <div id="status" class="panel">FLASHLIGHT: <span id="flashStatus">NOT FOUND</span></div>
+  <div id="bottomBar" class="panel"><b>W A S D</b> MOVE &nbsp;·&nbsp; <b>SHIFT</b> SPRINT &nbsp;·&nbsp; <b>E</b> INTERACT &nbsp;·&nbsp; <b>F</b> FLASHLIGHT &nbsp;·&nbsp; <b>ESC</b> PAUSE</div>
+</div>
+<div id="pause" class="panel"><strong>SHIFT PAUSED</strong><span>Click to return to the workshop</span></div>
+<div id="overlay">
+ <div id="intro">
+  <div id="eyebrow">AFTER-HOURS MAINTENANCE DIVISION</div>
+  <h1>THE BACKROOMS<br><span>ELECTRONICS WORKSHOP</span></h1>
+  <div class="subtitle">FNAF: MULTIMETER NIGHT SHIFT</div>
+  <p>Your night shift has started. The workshop's monitoring system is reporting inconsistent readings from several stations. The building is still powered, but most of the staff have gone home. Find the flashlight near the entrance, explore the facility, and inspect the four anomalies.</p>
+  <div class="controls">
+   <div><kbd>W A S D</kbd> Move</div><div><kbd>SHIFT</kbd> Sprint</div>
+   <div><kbd>MOUSE</kbd> Look around</div><div><kbd>E</kbd> Inspect / pick up</div>
+   <div><kbd>F</kbd> Toggle flashlight</div><div><kbd>ESC</kbd> Pause / release mouse</div>
+  </div>
+  <button id="start">BEGIN NIGHT SHIFT</button>
+  <div id="footnote">Best experienced on a computer with a mouse and keyboard. Headphones recommended. The game runs in your browser and uses Three.js from a CDN, so an internet connection is required.</div>
+ </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

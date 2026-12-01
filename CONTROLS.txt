@@ -1,0 +1,6 @@
+WASD - Move
+Mouse - Look
+SHIFT - Sprint
+E - Interact / pick up flashlight
+F - Toggle flashlight
+ESC - Release mouse / pause
